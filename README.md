@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 <div align="center">
   <img src="media/brand/yildirim_hero_banner.jpg" alt="YILDIRIM — ARAT Takımı Otonom Su Altı Roketi" width="100%">
   <br><br>
